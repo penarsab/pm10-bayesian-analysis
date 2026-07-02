@@ -1,0 +1,24 @@
+name: pm10-bayesian-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - requests
+  - cmdstanpy
+  - arviz
+  - arviz-stats
+  - h5netcdf
+  - h5py
+  - pyyaml
+  - scikit-learn
+  - statsmodels
+  - jupyter
+  - pytest
+  - pip
+  - pip:
+      - properscoring
+      - daft

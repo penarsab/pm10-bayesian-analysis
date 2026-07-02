@@ -1,0 +1,61 @@
+{
+  "fold_name": "holdout_60_20_20",
+  "source_file": "data/processed/krakow_zloty_rog_weather_pm10_2020_2024.csv",
+  "target": "PM10 at hour t",
+  "frequency": "hourly",
+  "train_start": "2020-01-01T01:00:00",
+  "train_end": "2022-12-25T18:00:00",
+  "validation_start": "2022-12-25T19:00:00",
+  "validation_end": "2023-12-31T18:00:00",
+  "test_start": "2023-12-31T19:00:00",
+  "test_end": "2024-12-31T23:00:00",
+  "note": "Means and standard deviations are computed only on the training split.",
+  "variables": {
+    "temp_lag1": {
+      "mean": 9.693582658779576,
+      "std": 8.579018179138025,
+      "standardized_column": "temp_z"
+    },
+    "humidity_lag1": {
+      "mean": 75.26089663760897,
+      "std": 16.7357341399627,
+      "standardized_column": "humidity_z"
+    },
+    "windspeed_lag1": {
+      "mean": 11.434725249066004,
+      "std": 6.449516525522872,
+      "standardized_column": "wind_speed_z"
+    },
+    "pressure_lag1": {
+      "mean": 990.5533779576589,
+      "std": 8.100939100219604,
+      "standardized_column": "pressure_z"
+    },
+    "log_pm10_prev": {
+      "center_mean_z_train": 3.16931952313204,
+      "centered_column": "log_pm10_prev_centered"
+    }
+  },
+  "fourier": {
+    "year_period_hours": 8766.0,
+    "day_period_hours": 24.0,
+    "annual_harmonics": 2,
+    "daily_harmonics": 2,
+    "year_sin_columns": [
+      "year_sin_1",
+      "year_sin_2"
+    ],
+    "year_cos_columns": [
+      "year_cos_1",
+      "year_cos_2"
+    ],
+    "day_sin_columns": [
+      "day_sin_1",
+      "day_sin_2"
+    ],
+    "day_cos_columns": [
+      "day_cos_1",
+      "day_cos_2"
+    ]
+  }
+}

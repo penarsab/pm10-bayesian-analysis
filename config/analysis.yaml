@@ -1,0 +1,48 @@
+project:
+  name: pm10-bayesian-analysis
+  city: Krakow
+  station: Zloty Rog
+
+data:
+  start_date: "2020-01-01 00:00:00"
+  end_date: "2024-12-31 23:00:00"
+  frequency: hourly
+  pm10_station_id: 16786
+  pm10_station_code: MpKrakZloRog-PM10-1g
+  weather_location:
+    latitude: 50.081197
+    longitude: 19.895358
+    timezone: Europe/Warsaw
+  max_forward_fill_steps: 2
+  raw_dir: data/raw
+  processed_dir: data/processed
+  modelling_file: data/processed/krakow_zloty_rog_weather_pm10_2020_2024.csv
+
+forecast:
+  horizon_steps: 1
+  test_fraction: 0.20
+  initial_train_fraction: 0.60
+  validation_window_fraction: 0.05
+  number_of_validation_folds: 4
+
+seasonality:
+  annual_harmonics: 2
+  daily_harmonics: 2
+
+sampling:
+  seed: 20260623
+  chains: 4
+  parallel_chains: 4
+  warmup: 1000
+  draws: 1000
+  target_accept: 0.90
+  max_treedepth: 12
+
+outputs:
+  save_netcdf: true
+  save_predictions: true
+  figure_format: pdf
+  table_format: csv
+  cmdstan_dir: results/fits/cmdstan
+  tables_dir: results/tables
+  figures_dir: results/figures

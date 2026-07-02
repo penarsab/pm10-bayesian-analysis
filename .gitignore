@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.codex/
+.agents/
+tmp/
+
+# Local article draft and exploratory notebook
+MDPI_Article_Template__1_/
+proj/
+reports/results_interpretation_notes.txt
+
+# CmdStan compiled executables and raw fit outputs
+stan/m1_meteorological
+stan/m2_fourier_seasonality
+stan/m3_dynamic_regression
+stan/m3_dynamic_student_t
+stan/m3_dynamic_wide_priors
+stan/*.exe
+stan_output*/
+results/fits/
+results/fits/*.nc
+results/fits/**/*.csv
+results/fits/**/*.txt
+results/fits/**/*.nc
+*.nc
+.pytest_cache/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db

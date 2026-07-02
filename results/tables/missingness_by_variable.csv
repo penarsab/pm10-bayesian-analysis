@@ -1,0 +1,6 @@
+variable,total_hours,observed_hours,missing_hours,missing_share,longest_missing_run_hours
+PM10,43848,43080,768,0.01751505199781062,58
+temp,43848,43848,0,0.0,0
+humidity,43848,43848,0,0.0,0
+windspeed,43848,43848,0,0.0,0
+sealevelpressure,43848,43848,0,0.0,0

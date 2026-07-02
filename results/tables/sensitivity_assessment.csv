@@ -1,0 +1,17 @@
+comparison,quantity,baseline_value,variant_value,absolute_change,relative_change,material_change,rule
+M3_wide_priors vs M3_baseline,mae,4.830754182520837,4.830561993783501,-0.00019218873733617414,-3.978441669244368e-05,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,rmse,7.400775313548746,7.3989859449058395,-0.0017893686429069078,-0.0002417812414371066,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,crps,3.5665339699620726,3.566289956062712,-0.0002440138993606844,-6.841765742757788e-05,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,width_90,22.455642093502732,22.455919226824886,0.0002771333221538441,1.2341367082708773e-05,False,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,mae,4.830754182520837,4.778064389359631,-0.05268979316120603,-0.010907156764849265,False,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,rmse,7.400775313548746,7.467779122925031,0.0670038093762848,0.00905362026781432,False,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,crps,3.5665339699620726,3.5212371629658423,-0.04529680699623029,-0.012700511863262019,False,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,width_90,22.455642093502732,21.429599587346296,-1.0260425061564362,-0.04569196916677387,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,beta.1_interval_width_90,0.012012539000000001,0.012371812,0.0003592729999999985,0.029908165126456485,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,beta.2_interval_width_90,0.007495865449999997,0.007294928699999998,-0.00020093674999999925,-0.026806344289437498,False,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,beta.3_interval_width_90,0.006741419999999998,0.006025774999999997,-0.0007156450000000009,-0.106156418084024,True,absolute relative change >= 5%
+M3_wide_priors vs M3_baseline,beta.4_interval_width_90,0.005974714999999997,0.005221720000000001,-0.0007529949999999959,-0.12603027926855026,True,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,beta.1_interval_width_90,0.012012539000000001,0.012372503999999994,0.00035996499999999335,0.029965771599159287,False,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,beta.2_interval_width_90,0.007495865449999997,0.0068823923500000005,-0.0006134730999999968,-0.08184153038659425,True,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,beta.3_interval_width_90,0.006741419999999998,0.005451134999999996,-0.0012902850000000021,-0.19139661970326763,True,absolute relative change >= 5%
+M3_dynamic_student_t vs M3_baseline,beta.4_interval_width_90,0.005974714999999997,0.004789240000000002,-0.0011854749999999949,-0.19841532190238287,True,absolute relative change >= 5%
