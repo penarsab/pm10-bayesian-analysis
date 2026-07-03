@@ -6,10 +6,6 @@ __pycache__/
 .agents/
 tmp/
 
-# Local article draft and exploratory notebook
-MDPI_Article_Template__1_/
-proj/
-reports/results_interpretation_notes.txt
 
 # CmdStan compiled executables and raw fit outputs
 stan/m1_meteorological
